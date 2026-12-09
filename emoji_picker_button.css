@@ -1,9 +1,17 @@
-/* Discord Add Emoji Button — 20x4 Custom Sprites */
+/* Discord Add Emoji Button — 20x4 Custom Sprites + 115% Scale */
 
 [class*="emojiButton_"],
 [class*="spriteContainer_"],
 [class*="spriteContainer_"] > [class*="sprite_"] {
   background-color: transparent !important;
+}
+
+[class*="emojiButton_"] {
+  transition: transform 0.12s ease !important;
+}
+
+[class*="emojiButton_"]:is(:hover, :focus-within) {
+  transform: scale(1.15) !important;
 }
 
 [class*="spriteContainer_"] {
