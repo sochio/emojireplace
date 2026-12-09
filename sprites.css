@@ -2,17 +2,17 @@
 
 :root {
   /* Лист 3e690084f78c9118 */
-  --emoji-sheet-3e69-yellow: url("https://github.com/sochio/emojireplace/blob/main/3e690084f78c9118_3db68a31fc_yellow.png?raw=true");
-  --emoji-sheet-3e69-tone1: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/3e690084f78c9118_3db68a31fc_skin_tone1.png");
+  --emoji-sheet-3e69-yellow: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/sprites/Main.png");
+  --emoji-sheet-3e69-tone1: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/sprites/light_skin_tone.png");
   --emoji-sheet-3e69-active: var(--emoji-sheet-3e69-yellow);
 
   /* Лист daf50411e89b806c */
-  --emoji-sheet-daf5-yellow: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_yellow.png");
-  --emoji-sheet-daf5-tone1: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone1.png");
-  --emoji-sheet-daf5-tone2: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone2.png");
-  --emoji-sheet-daf5-tone3: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone3.png");
-  --emoji-sheet-daf5-tone4: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone4.png");
-  --emoji-sheet-daf5-tone5: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone5.png");
+  --emoji-sheet-daf5-yellow: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/sprites/yellow.png");
+  --emoji-sheet-daf5-tone1: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/sprites/light_skin_tone.png");
+  --emoji-sheet-daf5-tone2: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/sprites/light_medium_skin_tone.png");
+  --emoji-sheet-daf5-tone3: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/sprites/medium_skin_tone.png");
+  --emoji-sheet-daf5-tone4: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/sprites/dark_medium_skin_tone.png");
+  --emoji-sheet-daf5-tone5: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/sprites/dark_skin_tone.png");
 
   /* Активный лист по умолчанию для daf50411e89b806c */
   --emoji-sheet-daf5-active: var(--emoji-sheet-daf5-yellow);
