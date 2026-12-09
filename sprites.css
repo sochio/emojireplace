@@ -1,0 +1,64 @@
+/* Vencord theme: подмена спрайт-листов эмодзи Discord */
+
+:root {
+  /* Лист 3e690084f78c9118 */
+  --emoji-sheet-3e69-yellow: url("https://github.com/sochio/emojireplace/blob/main/3e690084f78c9118_3db68a31fc_yellow.png?raw=true");
+  --emoji-sheet-3e69-tone1: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/3e690084f78c9118_3db68a31fc_skin_tone1.png");
+  --emoji-sheet-3e69-active: var(--emoji-sheet-3e69-yellow);
+
+  /* Лист daf50411e89b806c */
+  --emoji-sheet-daf5-yellow: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_yellow.png");
+  --emoji-sheet-daf5-tone1: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone1.png");
+  --emoji-sheet-daf5-tone2: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone2.png");
+  --emoji-sheet-daf5-tone3: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone3.png");
+  --emoji-sheet-daf5-tone4: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone4.png");
+  --emoji-sheet-daf5-tone5: url("https://raw.githubusercontent.com/sochio/emojireplace/refs/heads/main/daf50411e89b806c_2a8680dbad_skin_tone5.png");
+
+  /* Активный лист по умолчанию для daf50411e89b806c */
+  --emoji-sheet-daf5-active: var(--emoji-sheet-daf5-yellow);
+
+  /* 1x-размер сетки спрайт-листов */
+  --emoji-bg-size-3e69: 2016px 1872px;
+  --emoji-bg-size-daf5: 2016px 1872px;
+}
+
+/* Подмена по хэшу спрайта (пикер и прочие контейнеры) */
+div[class*="emojiSpriteImage_"][style*="3e690084f78c9118"],
+[style*="background-image"][style*="3e690084f78c9118"]:not([class*="emojiSpriteImage_"]) {
+  background-image: var(--emoji-sheet-3e69-active) !important;
+  background-size: var(--emoji-bg-size-3e69) !important;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+div[class*="emojiSpriteImage_"][style*="daf50411e89b806c"],
+[style*="background-image"][style*="daf50411e89b806c"]:not([class*="emojiSpriteImage_"]) {
+  background-image: var(--emoji-sheet-daf5-active) !important;
+  background-size: var(--emoji-bg-size-daf5) !important;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+/* Подмена эмодзи с тонами кожи (руки и т.п.) по data-name в пикере */
+button[data-type="emoji"][data-name*="::skin-tone-1"] div[class*="emojiSpriteImage_"] {
+  background-image: var(--emoji-sheet-daf5-tone1) !important;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+button[data-type="emoji"][data-name*="::skin-tone-2"] div[class*="emojiSpriteImage_"] {
+  background-image: var(--emoji-sheet-daf5-tone2) !important;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+button[data-type="emoji"][data-name*="::skin-tone-3"] div[class*="emojiSpriteImage_"] {
+  background-image: var(--emoji-sheet-daf5-tone3) !important;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+button[data-type="emoji"][data-name*="::skin-tone-4"] div[class*="emojiSpriteImage_"] {
+  background-image: var(--emoji-sheet-daf5-tone4) !important;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+button[data-type="emoji"][data-name*="::skin-tone-5"] div[class*="emojiSpriteImage_"] {
+  background-image: var(--emoji-sheet-daf5-tone5) !important;
+  image-rendering: -webkit-optimize-contrast;
+}
